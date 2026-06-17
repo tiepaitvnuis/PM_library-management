@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-06-16T00:00:00.000Z" type="device">
+  <diagram id="uc-diagram" name="Use Case Diagram">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- ===== SYSTEM BOUNDARY ===== -->
+        <mxCell id="boundary" value="Smart Library Management System" style="shape=umlFrame;whiteSpace=wrap;html=1;width=310;height=25;boundedLbl=1;verticalAlign=bottom;align=left;spacingLeft=5;fontSize=15;fontStyle=1;fillColor=none;strokeColor=#333333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="270" y="30" width="660" height="920" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== ACTORS ===== -->
+        <mxCell id="actor_lib" value="Librarian / Staff" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="320" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="700" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_sys" value="System" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="400" width="30" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== USE CASES ===== -->
+        <mxCell id="uc01" value="UC01: Login &amp;&lt;br&gt;Account Management" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="65" width="270" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc02" value="UC02: Book Management" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="175" width="270" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc03" value="UC03: Reader Management" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="285" width="270" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc04" value="UC04: Book Borrowing" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="395" width="270" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc05" value="UC05: Book Return &amp;&lt;br&gt;Extension" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="505" width="270" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc06" value="UC06: Category Management" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="615" width="270" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc07" value="UC07: Reports &amp; Statistics" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="725" width="270" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc08" value="UC08: System Configuration&lt;br&gt;&lt;i&gt;(Admin Only)&lt;/i&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="410" y="835" width="270" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== EDGES: Librarian/Staff → UC01-UC07 (Association) ===== -->
+        <mxCell id="e_lib_01" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc01" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_02" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc02" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_03" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc03" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_04" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc04" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_05" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc05" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_06" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc06" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_07" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc07" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== EDGE: Admin → UC08 (Exclusive Association) ===== -->
+        <mxCell id="e_adm_08" style="endArrow=none;html=1;strokeWidth=1.5;strokeColor=#D6B656;" edge="1" source="actor_admin" target="uc08" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== GENERALIZATION: Admin ——▷ Librarian ===== -->
+        <mxCell id="e_gen" value="" style="endArrow=block;endSize=16;endFill=0;html=1;strokeWidth=1.5;" edge="1" source="actor_admin" target="actor_lib" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== EDGES: System → UC04, UC05 (Automated / Dashed) ===== -->
+        <mxCell id="e_sys_04" value="&lt;i&gt;«automate»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="actor_sys" target="uc04" parent="1">
+          <mxGeometry x="-0.15" relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sys_05" value="&lt;i&gt;«automate»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="actor_sys" target="uc05" parent="1">
+          <mxGeometry x="-0.15" relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== NOTES ===== -->
+        <mxCell id="note1" value="&lt;b&gt;Generalization:&lt;/b&gt;&lt;br&gt;Admin inherits all Librarian/Staff&lt;br&gt;use cases, plus exclusive access&lt;br&gt;to UC08: System Configuration" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=15;fontSize=10;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;spacingLeft=5;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="860" width="230" height="75" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="note2" value="&lt;b&gt;System Actor:&lt;/b&gt;&lt;br&gt;• Auto-update overdue status&lt;br&gt;• Auto-calculate late penalty&lt;br&gt;• Auto-update book availability" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=15;fontSize=10;fillColor=#f5f5f5;strokeColor=#666666;align=left;spacingLeft=5;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="530" width="220" height="75" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

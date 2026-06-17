@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-06-16T00:00:00.000Z" type="device">
+  <diagram id="uc06-diagram" name="UC06: Category Management">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- ===== SYSTEM BOUNDARY ===== -->
+        <mxCell id="boundary" value="Smart Library Management System - UC06: Category Management" style="shape=umlFrame;whiteSpace=wrap;html=1;width=380;height=25;boundedLbl=1;verticalAlign=bottom;align=left;spacingLeft=5;fontSize=13;fontStyle=1;fillColor=none;strokeColor=#333333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="270" y="30" width="520" height="540" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== ACTORS ===== -->
+        <mxCell id="actor_lib" value="Librarian / Staff" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="240" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="440" width="30" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== USE CASES ===== -->
+        <mxCell id="uc06_main" value="UC06: Category Management" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="385" y="60" width="280" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_view" value="View Categories" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="160" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_create" value="Create Category Index" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="260" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_edit" value="Edit Category" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="360" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_delete" value="Delete Category" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="460" width="210" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== EDGES ===== -->
+        <mxCell id="e_lib_main" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc06_main" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_view" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_view" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_create" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_create" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_edit" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_edit" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_delete" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_delete" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Generalization -->
+        <mxCell id="e_gen" value="" style="endArrow=block;endSize=16;endFill=0;html=1;strokeWidth=1.5;" edge="1" source="actor_admin" target="actor_lib" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Note -->
+        <mxCell id="note" value="&lt;b&gt;UC06 Note:&lt;/b&gt;&lt;br&gt;• UI components support locally managed Category indexing&lt;br&gt;• Auto ID format `CAT-0XX` with unique uppercase Code" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=15;fontSize=10;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;spacingLeft=5;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="500" width="240" height="70" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

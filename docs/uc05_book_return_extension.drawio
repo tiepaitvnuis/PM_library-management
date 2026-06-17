@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-06-16T00:00:00.000Z" type="device">
+  <diagram id="uc05-diagram" name="UC05: Book Return &amp; Extension">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- ===== SYSTEM BOUNDARY ===== -->
+        <mxCell id="boundary" value="Smart Library Management System - UC05: Book Return &amp; Extension" style="shape=umlFrame;whiteSpace=wrap;html=1;width=410;height=25;boundedLbl=1;verticalAlign=bottom;align=left;spacingLeft=5;fontSize=13;fontStyle=1;fillColor=none;strokeColor=#333333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="270" y="30" width="530" height="520" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== ACTORS ===== -->
+        <mxCell id="actor_lib" value="Librarian / Staff" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="200" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="360" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_sys" value="System" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="240" width="30" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== USE CASES ===== -->
+        <mxCell id="uc05_main" value="UC05: Book Return &amp;&lt;br&gt;Extension" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="385" y="60" width="280" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_return" value="Return Book" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="160" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_penalty" value="Calculate Late Penalty" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="250" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_extend" value="Extend Borrowing Period" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="340" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_overdue" value="View &amp; Flag Overdue Loans" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="430" width="210" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== EDGES ===== -->
+        <mxCell id="e_lib_main" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc05_main" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_return" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_return" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_extend" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_extend" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_overdue" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_overdue" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Include relationships -->
+        <mxCell id="e_inc1" value="&lt;i&gt;«include»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="uc_return" target="uc_penalty" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- System Automations -->
+        <mxCell id="e_sys_penalty" value="&lt;i&gt;«automate»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="actor_sys" target="uc_penalty" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sys_overdue" value="&lt;i&gt;«automate»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="actor_sys" target="uc_overdue" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Generalization -->
+        <mxCell id="e_gen" value="" style="endArrow=block;endSize=16;endFill=0;html=1;strokeWidth=1.5;" edge="1" source="actor_admin" target="actor_lib" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Note -->
+        <mxCell id="note" value="&lt;b&gt;UC05 Business Rules:&lt;/b&gt;&lt;br&gt;• Late Return penalty: $1.00/day overdue&lt;br&gt;• Returns increment book availability by 1&lt;br&gt;• Extensions require newDueDate &amp;gt; currentDueDate" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=15;fontSize=10;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;spacingLeft=5;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="440" width="240" height="75" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

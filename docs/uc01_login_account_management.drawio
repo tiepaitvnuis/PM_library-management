@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-06-16T00:00:00.000Z" type="device">
+  <diagram id="uc01-diagram" name="UC01: Login &amp; Account Management">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- ===== SYSTEM BOUNDARY ===== -->
+        <mxCell id="boundary" value="Smart Library Management System - UC01: Login &amp; Account Management" style="shape=umlFrame;whiteSpace=wrap;html=1;width=450;height=25;boundedLbl=1;verticalAlign=bottom;align=left;spacingLeft=5;fontSize=13;fontStyle=1;fillColor=none;strokeColor=#333333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="270" y="30" width="520" height="480" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== ACTORS ===== -->
+        <mxCell id="actor_lib" value="Librarian / Staff" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="160" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="360" width="30" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== USE CASES ===== -->
+        <mxCell id="uc01_main" value="UC01: Login &amp;&lt;br&gt;Account Management" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="385" y="70" width="280" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_login" value="Login" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="180" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_profile" value="View Profile" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="280" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_provision" value="Provision Staff Account&lt;br&gt;&lt;i&gt;(Admin Only)&lt;/i&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="380" width="210" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== EDGES ===== -->
+        <!-- Librarian / Staff Associations -->
+        <mxCell id="e_lib_main" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc01_main" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_login" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_login" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_profile" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_profile" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Admin Associations -->
+        <mxCell id="e_adm_provision" style="endArrow=none;html=1;strokeWidth=1.5;strokeColor=#D6B656;" edge="1" source="actor_admin" target="uc_provision" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Generalization -->
+        <mxCell id="e_gen" value="" style="endArrow=block;endSize=16;endFill=0;html=1;strokeWidth=1.5;" edge="1" source="actor_admin" target="actor_lib" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Notes -->
+        <mxCell id="note" value="&lt;b&gt;UC01 Scope:&lt;/b&gt;&lt;br&gt;• Session management (JWT 7 days)&lt;br&gt;• bcrypt hashing for user passwords&lt;br&gt;• Role segregation (Admin privileges)" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=15;fontSize=10;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;spacingLeft=5;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="440" width="220" height="70" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

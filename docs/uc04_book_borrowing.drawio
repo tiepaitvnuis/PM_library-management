@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-06-16T00:00:00.000Z" type="device">
+  <diagram id="uc04-diagram" name="UC04: Book Borrowing">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- ===== SYSTEM BOUNDARY ===== -->
+        <mxCell id="boundary" value="Smart Library Management System - UC04: Book Borrowing" style="shape=umlFrame;whiteSpace=wrap;html=1;width=380;height=25;boundedLbl=1;verticalAlign=bottom;align=left;spacingLeft=5;fontSize=13;fontStyle=1;fillColor=none;strokeColor=#333333;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="270" y="30" width="530" height="520" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== ACTORS ===== -->
+        <mxCell id="actor_lib" value="Librarian / Staff" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="200" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="360" width="30" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="actor_sys" value="System" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="240" width="30" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== USE CASES ===== -->
+        <mxCell id="uc04_main" value="UC04: Book Borrowing" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="385" y="60" width="280" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_create" value="Create Borrow Transaction" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="160" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_verify_reader" value="Verify Reader Status" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="250" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_verify_book" value="Verify Book Availability" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="340" width="210" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc_inventory" value="Update Book Inventory" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="420" y="430" width="210" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- ===== EDGES ===== -->
+        <mxCell id="e_lib_main" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc04_main" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_lib_create" style="endArrow=none;html=1;" edge="1" source="actor_lib" target="uc_create" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Include relationships -->
+        <mxCell id="e_inc1" value="&lt;i&gt;«include»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="uc_create" target="uc_verify_reader" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_inc2" value="&lt;i&gt;«include»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="uc_create" target="uc_verify_book" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_inc3" value="&lt;i&gt;«include»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="uc_create" target="uc_inventory" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- System Automations -->
+        <mxCell id="e_sys_verify_reader" value="&lt;i&gt;«automate»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="actor_sys" target="uc_verify_reader" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sys_verify_book" value="&lt;i&gt;«automate»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="actor_sys" target="uc_verify_book" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e_sys_inventory" value="&lt;i&gt;«automate»&lt;/i&gt;" style="endArrow=open;endSize=10;html=1;dashed=1;dashPattern=8 4;fontSize=9;labelBackgroundColor=#FFFFFF;strokeColor=#808080;" edge="1" source="actor_sys" target="uc_inventory" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Generalization -->
+        <mxCell id="e_gen" value="" style="endArrow=block;endSize=16;endFill=0;html=1;strokeWidth=1.5;" edge="1" source="actor_admin" target="actor_lib" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Note -->
+        <mxCell id="note" value="&lt;b&gt;UC04 Transaction Rules:&lt;/b&gt;&lt;br&gt;• Uses MySQL Transactions with `FOR UPDATE` row locking&lt;br&gt;• Verifies reader status is 'active' &amp;amp; loans &amp;lt; max_borrow&lt;br&gt;• Verifies book available copies &amp;gt; 0" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=15;fontSize=10;fillColor=#FFF2CC;strokeColor=#D6B656;align=left;spacingLeft=5;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="440" width="240" height="75" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
